@@ -1,0 +1,146 @@
+
+.login-page {
+  min-height: 100vh;
+  padding: 65px 10%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  background: radial-gradient(circle at 20% 50%, #1b2c49, #080e1d 65%);
+  color: white;
+}
+
+.login-brand h1 {
+  color: #dfb76c;
+  font-size: 42px;
+  letter-spacing: 3px;
+}
+
+.login-brand h1 span {
+  color: white;
+}
+
+.brand-tag, .login-eyebrow {
+  color: #dfb76c;
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-top: 12px;
+}
+
+.login-brand h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 49px;
+  line-height: 1.2;
+  margin: 45px 0 20px;
+}
+
+.login-brand h2 span {
+  color: #dfb76c;
+}
+
+.brand-description {
+  color: #aab4c8;
+  line-height: 1.8;
+  max-width: 400px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 45px;
+  background: #15223a;
+  border: 1px solid #dfb76c44;
+  border-radius: 15px;
+  box-shadow: 0 25px 70px #0005;
+}
+
+.login-card h2 {
+  font-size: 30px;
+  margin: 18px 0 8px;
+}
+
+.login-subtitle {
+  color: #aab4c8;
+  font-size: 14px;
+  margin-bottom: 35px;
+}
+
+.login-card form label {
+  display: block;
+  color: #c6cede;
+  font-size: 13px;
+  margin: 22px 0 9px;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 15px;
+  background: #0d182c;
+  color: white;
+  border: 1px solid #394963;
+  border-radius: 6px;
+  outline: none;
+}
+
+.login-card input:focus {
+  border-color: #dfb76c;
+}
+
+.password-wrapper {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.password-wrapper input {
+  padding-right: 65px;
+}
+
+.password-wrapper button {
+  position: absolute;
+  right: 12px;
+  background: none;
+  border: none;
+  color: #dfb76c;
+  cursor: pointer;
+}
+
+.login-submit {
+  width: 100%;
+  margin-top: 30px;
+  padding: 16px;
+  background: #dfb76c;
+  color: #10182a;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.register-link {
+  text-align: center;
+  color: #aab4c8;
+  font-size: 13px;
+  margin-top: 25px;
+}
+
+.register-link a {
+  color: #dfb76c;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+@media (max-width: 800px) {
+  .login-page {
+    flex-direction: column;
+    padding: 40px 6%;
+  }
+
+  .login-brand h2 {
+    font-size: 38px;
+  }
+
+  .login-card {
+    padding: 30px;
+  }
+}

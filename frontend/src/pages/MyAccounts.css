@@ -1,0 +1,98 @@
+
+.my-accounts-page {
+  min-height: 100vh;
+  padding: 40px;
+  background: radial-gradient(circle at top, #1b2c49, #080e1d 70%);
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.my-accounts-container {
+  max-width: 1000px;
+  margin: 40px auto;
+}
+
+.accounts-back {
+  color: #dfb76c;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.accounts-label {
+  color: #dfb76c;
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-top: 35px;
+}
+
+.my-accounts-container h1 {
+  font-size: 32px;
+  margin-top: 15px;
+}
+
+.accounts-subtitle {
+  color: #aab4c8;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.accounts-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.account-detail-card {
+  padding: 30px;
+  background: #15223a;
+  border: 1px solid #dfb76c55;
+  border-radius: 15px;
+  box-shadow: 0 20px 50px #0004;
+}
+
+.account-detail-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+  color: #dfb76c;
+  font-size: 14px;
+}
+
+.account-status {
+  background: #174b3b;
+  color: #79e0b5;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+}
+
+.account-detail-card p {
+  color: #8996aa;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-top: 20px;
+}
+
+.account-detail-card h2 {
+  font-size: 20px;
+  letter-spacing: 2px;
+  margin-top: 10px;
+}
+
+.account-detail-card h3 {
+  color: #dfb76c;
+  font-size: 25px;
+  margin-top: 10px;
+}
+
+@media (max-width: 600px) {
+  .my-accounts-page {
+    padding: 20px;
+  }
+
+  .account-detail-card {
+    padding: 22px;
+  }
+}

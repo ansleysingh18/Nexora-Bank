@@ -1,0 +1,117 @@
+
+.create-account-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+  background: #080d18;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.create-account-card {
+  width: 100%;
+  max-width: 480px;
+  padding: 40px;
+  background: #111a2b;
+  border: 1px solid #263650;
+  border-radius: 16px;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.35);
+}
+
+.create-account-back {
+  color: #a8b7ce;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.create-account-back:hover {
+  color: #ffffff;
+}
+
+.create-account-label {
+  margin-top: 35px;
+  color: #48c6ef;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.create-account-card h1 {
+  margin: 12px 0;
+  font-size: 32px;
+}
+
+.create-account-subtitle {
+  color: #9baac0;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.create-account-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.create-account-card label {
+  color: #dce6f5;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.create-account-card select {
+  width: 100%;
+  padding: 14px;
+  background: #0b1322;
+  color: #ffffff;
+  border: 1px solid #354762;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+}
+
+.create-account-note {
+  color: #91a2ba;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.create-account-card button {
+  margin-top: 12px;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #168bd0;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.create-account-card button:hover {
+  background: #0875b8;
+}
+
+.create-account-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.create-account-error {
+  color: #ff7777;
+  font-size: 13px;
+}
+
+@media (max-width: 520px) {
+  .create-account-card {
+    padding: 28px 22px;
+  }
+
+  .create-account-card h1 {
+    font-size: 27px;
+  }
+}
+
